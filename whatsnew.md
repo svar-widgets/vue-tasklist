@@ -1,3 +1,9 @@
+## 2.6.3
+
+### Fixes
+
+- The "Add task" button is stretched to full width
+
 ## 2.6.2
 
 - Using Vue Core v2.6.2

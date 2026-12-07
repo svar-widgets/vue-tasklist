@@ -145,7 +145,7 @@ function onupdate({ task, content, status, next }) {
 	flex-direction: column;
 }
 
-.wx-button {
+div.wx-button {
 	width: 100%;
 }
 
